@@ -1,0 +1,18 @@
+{
+  "name": "a11y-playwright-claude-demo",
+  "version": "1.0.0",
+  "description": "WCAG 2.2 AA accessibility test with Playwright + axe-core, written by Claude Code (Tester 2.0 bonus episode)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "Tester 2.0",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2"
+  }
+}
